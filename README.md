@@ -1,25 +1,24 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:1E3A8A,100:7C3AED&height=270&section=header&text=Lakhansing%20Patil&fontSize=60&fontColor=FFFFFF&fontAlignY=36&desc=SDE%20Intern%20%40%20Amazon%20%20%E2%80%A2%20%20Android%20Architect%20%20%E2%80%A2%20%20Algorithm%20Wizard&descSize=18&descAlignY=57&animation=fadeIn" alt="Lakhansing Patil" />
+<img width="100%" src="assets/hero.svg" alt="Lakhansing Patil, SDE Intern at Amazon" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=780&height=40&lines=Building+products+that+change+the+world+at+scale;Android+%E2%80%A2+Web+%E2%80%A2+Algorithms+%E2%80%A2+System+Design+%E2%80%A2+AI%2FML;SDE+Intern+%40+Amazon+%E2%80%94+Pune%2C+India;3000%2B+contributions+in+2026" alt="Typing" />
 
 <br/>
 
-<a href="#experience"><img src="https://img.shields.io/badge/EXPERIENCE-0D1117?style=for-the-badge&labelColor=0D1117&color=38BDF8" /></a>
-<a href="#projects"><img src="https://img.shields.io/badge/PROJECTS-0D1117?style=for-the-badge&labelColor=0D1117&color=38BDF8" /></a>
-<a href="#skills"><img src="https://img.shields.io/badge/SKILLS-0D1117?style=for-the-badge&labelColor=0D1117&color=38BDF8" /></a>
-<a href="#stats"><img src="https://img.shields.io/badge/STATS-0D1117?style=for-the-badge&labelColor=0D1117&color=38BDF8" /></a>
-<a href="#achievements"><img src="https://img.shields.io/badge/ACHIEVEMENTS-0D1117?style=for-the-badge&labelColor=0D1117&color=38BDF8" /></a>
-<a href="#contact"><img src="https://img.shields.io/badge/CONTACT-0D1117?style=for-the-badge&labelColor=0D1117&color=38BDF8" /></a>
+<a href="#experience"><img src="https://img.shields.io/badge/01-EXPERIENCE-161B22?style=for-the-badge&labelColor=1E3A8A" /></a>
+<a href="#projects"><img src="https://img.shields.io/badge/02-PROJECTS-161B22?style=for-the-badge&labelColor=1E3A8A" /></a>
+<a href="#skills"><img src="https://img.shields.io/badge/03-SKILLS-161B22?style=for-the-badge&labelColor=1E3A8A" /></a>
+<a href="#stats"><img src="https://img.shields.io/badge/04-STATS-161B22?style=for-the-badge&labelColor=1E3A8A" /></a>
+<a href="#achievements"><img src="https://img.shields.io/badge/05-ACHIEVEMENTS-161B22?style=for-the-badge&labelColor=1E3A8A" /></a>
+<a href="#contact"><img src="https://img.shields.io/badge/06-CONTACT-161B22?style=for-the-badge&labelColor=1E3A8A" /></a>
 
 <br/><br/>
 
 <img src="https://img.shields.io/badge/Amazon-SDE%20Intern-FF9900?style=flat-square&logo=amazon&logoColor=white" />
-<img src="https://img.shields.io/badge/Bosch-GenAI%20Intern-E20015?style=flat-square&logo=bosch&logoColor=white" />
+<img src="https://img.shields.io/badge/Bosch-GenAI%20Intern-E20015?style=flat-square" />
 <img src="https://img.shields.io/badge/Google-Intern%20%C2%B7%20GSoC%202025-4285F4?style=flat-square&logo=google&logoColor=white" />
 <img src="https://img.shields.io/badge/2026%20Contributions-3000%2B-2EA043?style=flat-square&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/CGPA-8.59%2F10-7C3AED?style=flat-square" />
 <img src="https://komarev.com/ghpvc/?username=lakhanpatil99&label=Profile%20Views&color=0e75b6&style=flat-square" />
 
 </div>
@@ -270,9 +269,12 @@ Coursework: Data Structures &amp; Algorithms · Operating Systems · DBMS · Com
 
 <img width="100%" src="https://streak-stats.demolab.com?user=lakhanpatil99&hide_border=true&background=0D1117&ring=38BDF8&fire=8B5CF6&currStreakLabel=38BDF8&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=lakhanpatil99&bg_color=0D1117&color=38BDF8&line=8B5CF6&point=FFFFFF&area=true&area_color=8B5CF6&hide_border=true&title_color=38BDF8" />
+<img width="100%" src="https://ghchart.rshah.org/38bdf8/lakhanpatil99" alt="Contribution chart" />
 
-<img src="https://github-profile-trophy.vercel.app/?username=lakhanpatil99&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=8" />
+<br/><br/>
+
+<img src="https://img.shields.io/github/followers/lakhanpatil99?style=for-the-badge&logo=github&labelColor=161B22&color=38BDF8" />
+<img src="https://img.shields.io/github/created-at/lakhanpatil99?style=for-the-badge&label=On%20GitHub%20Since&labelColor=161B22&color=8B5CF6" />
 
 </div>
 
