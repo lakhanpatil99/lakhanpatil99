@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="assets/hero.svg" alt="Lakhansing Patil, SDE Intern at Amazon" />
+<img width="100%" src="hero.svg" alt="Lakhansing Patil, SDE Intern at Amazon" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=780&height=40&lines=Building+products+that+change+the+world+at+scale;Android+%E2%80%A2+Web+%E2%80%A2+Algorithms+%E2%80%A2+System+Design+%E2%80%A2+AI%2FML;SDE+Intern+%40+Amazon+%E2%80%94+Pune%2C+India;3000%2B+contributions+in+2026" alt="Typing" />
 
